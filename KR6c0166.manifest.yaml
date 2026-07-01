@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6c0166/v1
+canonical_location: https://kanripo.org/bkk/KR6c0166/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若心經註解
+  identifiers:
+    alt_id:
+    - X26n0547
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0547.xml
+    old_id: X26n0547
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0166_000.yaml, hash: 'sha256:2c80e1f3b8dca918272ef6ab7dd106a51a77155e3764463e3469c556d981af7f'}
+  - {seq: 1, filename: KR6c0166_001.yaml, hash: 'sha256:ecfdf45ef9a2cf94559bdf1efaf876dc9d051aaddd312719a23ecaca78556851'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0166_000.markers.yaml, hash: 'sha256:aea20edcf2a6004fba6aa35cd7b40e5e061c5d84e05367901bb6557cd53b9f71'}
+  - {seq: 1, role: markers, filename: assets/KR6c0166_001.markers.yaml, hash: 'sha256:d3e1ebbb02d2db8bc4884a2fb47cee5c2db045c0325359582359443684384f31'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0166_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 547-A 心經註解序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0166_X_000-mulu-2
+    span:
+    - front
+    - 216
+    - 216
+  label: 心經註解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0166_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 3647
+  label: 心經註解
+  type: juan
+  level: 1
+hash: sha256:f07e6f73dc4bc45292ce9d8b486544f949ddeecb40543f868f7332065416cd35
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
