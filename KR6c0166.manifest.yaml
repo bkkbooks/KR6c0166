@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0166_000.yaml, hash: 'sha256:2c80e1f3b8dca918272ef6ab7dd106a51a77155e3764463e3469c556d981af7f'}
+  - {seq: 0, filename: KR6c0166_000.yaml, hash: 'sha256:124242343b85c83a71c2e5011d9c8d56ae0b1dd6c303b14a9545c0694311cc20'}
   - {seq: 1, filename: KR6c0166_001.yaml, hash: 'sha256:20f737a2253551b97e0ab69eb54f87bc538aa076161932982f9c4a51f2863cdf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0166_000.markers.yaml, hash: 'sha256:e6e1aa6967f0a826b14b9404d1bd6e598284d77e0f842f9328b8051971620970'}
+  - {seq: 0, role: markers, filename: assets/KR6c0166_000.markers.yaml, hash: 'sha256:e12c69c2c4ee6f673ba7d0de8cd65036927e4724b3cfab5741a7ff8bd17d1dc7'}
   - {seq: 1, role: markers, filename: assets/KR6c0166_001.markers.yaml, hash: 'sha256:951ee6a7b7862978bbedc6dd9419906779f05de763a5ae31295febfb1d33f004'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6c0166_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 547-A 心經註解序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0166_X_000-mulu-2
     span:
-    - front
+    - body
     - 216
     - 216
   label: 心經註解
@@ -57,7 +57,7 @@ table_of_contents:
   label: 心經註解
   type: juan
   level: 1
-hash: sha256:207bb4c9d66ad18674acace12d121c4968ea3f417e0c1f67f00aab2784680281
+hash: sha256:77f15fe8d24b5ed72f5af4026237371cf09324bf0b27e58d9ab64c0fd98c8a39
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

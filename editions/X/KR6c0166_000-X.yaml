@@ -1,14 +1,11 @@
 canonical_identifier: bkk:krp/KR6c0166/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 心經註解序夫虗空本無也有氣而有形有形而有心有心而有言有言而有經則心者有而有孰疑其為無也然而虗空心體仍然自在故名曰無而經中所言從無眼界起至以無所得連綿一十三字珠聯貫引不可阻遏亦復何有乎人即無法自應無故曰諸法空相人法俱空則心本無心而經亦無經觀空入定我與天一而天反不勝其有矣惟天不勝其有所以為天而佛不勝其無所以異天善學者悟其與天同又悟其與天異則有而非有無而非無非有無非非有無斯動靜互根而可以歸儒可以入道矣萬曆丁巳中秋日來雲居士繼明諸萬里序
   hash: sha256:4801343021f1d6d1a6614e3f8ad41f47c4e5daa3feaab743b330a434dc32d5ec
   markers:
   - {type: 序, offset: 0, content: No. 547-A 心經註解序, id: KR6c0166_X_000-mulu-1, level: '1'}
   - {type: 其他, offset: 216, content: 心經註解, id: KR6c0166_X_000-mulu-2, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 般若心經註解
   edition:
@@ -17,4 +14,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X26/X26n0547.xml
     old_id: X26n0547
-hash: sha256:3fc4df4b91d868783ec241a291af951888bea15d5b28e6d034c06a0d04668cbb
+hash: sha256:546fa343b8a856be4de5e723b73a33f049bc60a956301df0fec21891dbeb0fbe
